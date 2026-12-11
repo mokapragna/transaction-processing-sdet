@@ -8,7 +8,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.sdet</groupId>
-    <artifactId>fde-l2-transaction-processing-sdet</artifactId>
+    <artifactId>transaction-processing-sdet</artifactId>
     <version>1.0.0</version>
 
     <name>FDE L2 Transaction Processing SDET</name>
@@ -40,6 +40,14 @@
             <artifactId>jackson-databind</artifactId>
             <version>${jackson.version}</version>
         </dependency>
+               
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>7.11.0</version>
+            <scope>test</scope>
+        </dependency>
+
 
     </dependencies>
 
